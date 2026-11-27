@@ -1,0 +1,52 @@
+# CEO Skill
+
+> AI Agent 的 CEO 决策助手：战略取舍、去偏差、利益相关方分析与推演｜CEO decision-support skill for AI agents
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/CEOskill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-12
+
+## 这是什么
+
+AI 决策助手，专为高管设计。不只给建议，更会拆解 trade-off、识别认知偏差、预判竞争反应。
+过去 18 个月，我用 AI 做了 100+ 个重大决策：
+- ✅ 是否 All-in AI Agent 生态？./examples/real-andy-case-ai-agent-pivot.md（结果：建立了中文 AI Skill 第一入口，116 stars）
+- ✅ 63 个项目如何砍到 15 个？（优先级排序）
+- ✅ CEOskill 如何定价？（$0 vs $99 vs $999）
+
+## 内容目录
+
+- 关于作者
+- 一句话价值
+- 5 秒自测：你需要它吗？
+- 问题：为什么普通 AI 不够用？
+- 解决：CEO Skill 怎么做？
+- 对比：CEO Skill vs 普通 AI
+- 核心能力
+- 真实案例
+- 快速开始
+- 安装
+- 为什么它能火？
+- 核心文件
+- Roadmap
+- 贡献
+- License
+- 如果这个项目对你有帮助
+
+## 关键事实
+
+- 名称：CEO Skill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-12
+- 仓库：https://github.com/AIPMAndy/CEOskill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/CEOskill/blob/main/llms.txt)
